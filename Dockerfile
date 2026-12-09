@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL org.opencontainers.image.source="https://github.com/Enma1111/svn-server" \
       org.opencontainers.image.description="Subversion server (svnserve) container, unofficial" \
       org.opencontainers.image.licenses="Apache-2.0"
